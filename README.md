@@ -18,9 +18,9 @@ An automated e-commerce backend that ingests storefront (Shopify/WooCommerce) or
 
 | # | Deliverable | Files |
 |---|---|---|
-| 1 | Requirements Table (FR-001 to FR-005, NFR-001 & NFR-002) with Requirements Traceability Matrix | `Lab1_Requirements_Table.docx`, `Lab1_Requirements_Table.pdf` |
+| 1 | Requirements Table (FR-001 to FR-005, NFR-001 & NFR-002) with Requirements Traceability Matrix | `Lab1_Requirements_Table.pdf` |
 | 2 | UML Use-Case Diagram (actors, use cases UC-01 to UC-07, «include» and «extend») | `Lab1_UseCase_Diagram.pdf`, `Lab1_UseCase_Diagram.drawio` |
-| 3 | Use-Case Flow Specification – UC-01 Receive & Process Order (Preconditions, Postconditions, Main Success Scenario, Alternate Flows) | `Lab1_UseCase_Flow_UC01.docx`, `Lab1_UseCase_Flow_UC01.pdf` |
+| 3 | Use-Case Flow Specification – UC-01 Receive & Process Order (Preconditions, Postconditions, Main Success Scenario, Alternate Flows) | `Lab1_UseCase_Flow_UC01.pdf` |
 
 ### Use Cases
 
@@ -42,7 +42,7 @@ Jira Scrum project **Dropshipping Inventory & Order Orchestrator** (key: DIOO), 
 
 | # | Deliverable | Files |
 |---|---|---|
-| 1 | Epics, User Stories, priorities and story points; screenshots of backlog, sprint boards and burndown charts; reflection answers | `Lab2_Jira_Report.pdf`, `Lab2_Jira_Report.docx` |
+| 1 | Epics, User Stories, priorities and story points; screenshots of backlog, sprint boards and burndown charts; reflection answers | `Lab2_Jira_Report.pdf` |
 
 ### Epics
 
