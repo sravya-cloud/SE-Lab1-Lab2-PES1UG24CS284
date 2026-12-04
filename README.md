@@ -1,4 +1,4 @@
-# Lab 1 – Requirements Engineering & UML Use-Case Modelling
+# Software Engineering Lab – Lab 1 & Lab 2
 
 **Problem Statement #38 – Dropshipping Inventory & Order Orchestrator**
 
@@ -12,7 +12,9 @@ An automated e-commerce backend that ingests storefront (Shopify/WooCommerce) or
 
 **Actors:** E-Commerce Platform, E-Store Owner, Supplier Partner
 
-## Deliverables
+## Lab 1 – Requirements Engineering & UML Use-Case Modelling
+
+### Deliverables
 
 | # | Deliverable | Files |
 |---|---|---|
@@ -20,7 +22,7 @@ An automated e-commerce backend that ingests storefront (Shopify/WooCommerce) or
 | 2 | UML Use-Case Diagram (actors, use cases UC-01 to UC-07, «include» and «extend») | `Lab1_UseCase_Diagram.pdf`, `Lab1_UseCase_Diagram.drawio` |
 | 3 | Use-Case Flow Specification – UC-01 Receive & Process Order (Preconditions, Postconditions, Main Success Scenario, Alternate Flows) | `Lab1_UseCase_Flow_UC01.docx`, `Lab1_UseCase_Flow_UC01.pdf` |
 
-## Use Cases
+### Use Cases
 
 | ID | Use Case | Requirement |
 |---|---|---|
@@ -33,3 +35,26 @@ An automated e-commerce backend that ingests storefront (Shopify/WooCommerce) or
 | UC-07 | View Order & Fulfillment Status | FR-005 |
 
 The `.drawio` file can be opened at [app.diagrams.net](https://app.diagrams.net).
+
+## Lab 2 – Agile Backlog Creation & Sprint Simulation in Jira
+
+Jira Scrum project **Dropshipping Inventory & Order Orchestrator** (key: DIOO), built from the Lab 1 requirements.
+
+| # | Deliverable | Files |
+|---|---|---|
+| 1 | Epics, User Stories, priorities and story points; screenshots of backlog, sprint boards and burndown charts; reflection answers | `Lab2_Jira_Report.pdf`, `Lab2_Jira_Report.docx` |
+
+### Epics
+
+| Epic | Name | Story Points |
+|---|---|---|
+| DIOO-1 | Order Ingestion & Supplier Fulfillment | 26 |
+| DIOO-2 | Order Tracking & Fulfillment Visibility | 11 |
+| DIOO-3 | Platform Performance & Reliability | 8 |
+
+### Sprints
+
+| Sprint | Duration | Committed | Completed |
+|---|---|---|---|
+| DIOO Sprint 1 | 1 week | 23 SP (4 stories) | 23 SP |
+| DIOO Sprint 2 | 1 week | 22 SP (5 stories) | 22 SP |
